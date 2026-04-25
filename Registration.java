@@ -39,7 +39,7 @@ public class Registration extends javax.swing.JFrame {
         Passwordregf = new javax.swing.JPasswordField();
         PasswordReg1 = new javax.swing.JLabel();
         PasswordReg2 = new javax.swing.JLabel();
-        Firstnamereg = new javax.swing.JTextField();
+        Firstnameregfd = new javax.swing.JTextField();
         jPanel1 = new javax.swing.JPanel();
         jLabel1 = new javax.swing.JLabel();
 
@@ -117,11 +117,11 @@ public class Registration extends javax.swing.JFrame {
         PasswordReg2.setText("Password");
         RigesterWindow.add(PasswordReg2, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 240, -1, -1));
 
-        Firstnamereg.setBackground(new java.awt.Color(66, 71, 105));
-        Firstnamereg.setFont(new java.awt.Font("Fixedsys Excelsior 3.01", 0, 14)); // NOI18N
-        Firstnamereg.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 2));
-        Firstnamereg.addActionListener(this::FirstnameregActionPerformed);
-        RigesterWindow.add(Firstnamereg, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 100, 189, 30));
+        Firstnameregfd.setBackground(new java.awt.Color(66, 71, 105));
+        Firstnameregfd.setFont(new java.awt.Font("Fixedsys Excelsior 3.01", 0, 14)); // NOI18N
+        Firstnameregfd.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 2));
+        Firstnameregfd.addActionListener(this::FirstnameregfdActionPerformed);
+        RigesterWindow.add(Firstnameregfd, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 100, 189, 30));
 
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
@@ -142,7 +142,7 @@ public class Registration extends javax.swing.JFrame {
 
     private void RegisterButActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_RegisterButActionPerformed
 
-        String Firstname = Firstnamereg.getText();
+        String Firstname = Firstnameregfd.getText();
         String Lastname = lastnamereg.getText();
         String user = userreg.getText();
         String pass = String.valueOf(Passwordregf.getPassword());
@@ -198,9 +198,9 @@ public class Registration extends javax.swing.JFrame {
         // TODO add your handling code here:
     }//GEN-LAST:event_RegisterMouseClicked
 
-    private void FirstnameregActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_FirstnameregActionPerformed
+    private void FirstnameregfdActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_FirstnameregfdActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_FirstnameregActionPerformed
+    }//GEN-LAST:event_FirstnameregfdActionPerformed
 
     /**
      * @param args the command line arguments
@@ -228,7 +228,7 @@ public class Registration extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JTextField Firstnamereg;
+    private javax.swing.JTextField Firstnameregfd;
     private javax.swing.JLabel NameRegister;
     private javax.swing.JLabel PasswordReg;
     private javax.swing.JLabel PasswordReg1;
